@@ -8,13 +8,9 @@ class Salary:
         self.WorkBus = WorkBus
 
     def total(self):
-        return(
-            self.FoodDin+
-            self.Entertime+
-            self.health+
-            self.personal+
-            self.WorkBus
-        )
+        # مثال داخل دالة total() في salary.py
+        return sum(int(x) for x in [self.FoodDin, self.Entertime, self.health, self.personal, self.WorkBus])
+
 
     def finsh(self):
         return(self.salary - self.total())
